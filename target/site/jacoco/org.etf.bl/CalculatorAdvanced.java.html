@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>CalculatorAdvanced.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">TKS_Calculator</a> &gt; <a href="index.source.html" class="el_package">org.etf.bl</a> &gt; <span class="el_source">CalculatorAdvanced.java</span></div><h1>CalculatorAdvanced.java</h1><pre class="source lang-java linenums">package org.etf.bl;
+
+/**
+ * An advanced calculator class that extends basic Calculator functionality.
+ * Provides additional operations including power, factorial, and number characteristics.
+ *
+ * @author Danijela Obradovic
+ * @version 1.0
+ */
+
+public class CalculatorAdvanced extends Calculator {
+
+    /**
+     * Constructs a new CalculatorAdvanced with initial value of 0.0.
+     */
+
+    public CalculatorAdvanced() {
+<span class="fc" id="L18">        super();</span>
+<span class="fc" id="L19">    }</span>
+
+    /**
+     * Performs advanced calculations based on the given action.
+     * For digit actions (0-9): calculates currentValue raised to the power of action.
+     * For '!' action: calculates factorial of the integer part of currentValue.
+     *
+     * @param action the action to perform (0-9 for power and ! for factorial)
+     * @throws NotSupportedOperationException if action is not supported
+     * @throws NumberNotInAreaException if currentValue is not in valid range for factorial
+     */
+
+    public void calculateAdvanced(char action) {
+<span class="fc bfc" id="L32" title="All 4 branches covered.">        if (action &gt;= '0' &amp;&amp; action &lt;= '9') {</span>
+            // Power operation
+<span class="fc" id="L34">            int power = Character.getNumericValue(action);</span>
+<span class="fc" id="L35">            int base = getCurrentValue().intValue();</span>
+<span class="fc" id="L36">            setCurrentValue(calculatePower(base, power));</span>
+<span class="fc bfc" id="L37" title="All 2 branches covered.">        } else if (action == '!') {</span>
+            // Factorial operation
+<span class="fc" id="L39">            int number = getCurrentValue().intValue();</span>
+<span class="fc bfc" id="L40" title="All 4 branches covered.">            if (number &lt; 0 || number &gt; 10) {</span>
+<span class="fc" id="L41">                throw new NumberNotInAreaException(&quot;Factorial is only supported for numbers in range [0, 10]&quot;);</span>
+            }
+<span class="fc" id="L43">            setCurrentValue((double) calculateFactorial(number));</span>
+<span class="fc" id="L44">        } else {</span>
+<span class="fc" id="L45">            throw new NotSupportedOperationException(&quot;Action '&quot; + action + &quot;' is not supported&quot;);</span>
+        }
+<span class="fc" id="L47">    }</span>
+
+    /**
+     * Calculates the power of a number (base^exponent).
+     * Implementation without using Math.pow().
+     *
+     * @param base the base number
+     * @param exponent the exponent
+     * @return the result of base raised to exponent
+     */
+
+    private double calculatePower(int base, int exponent) {
+<span class="fc bfc" id="L59" title="All 2 branches covered.">        if (exponent == 0) {</span>
+<span class="fc" id="L60">            return 1.0;</span>
+        }
+
+<span class="fc" id="L63">        double result = 1.0;</span>
+
+<span class="fc bfc" id="L65" title="All 2 branches covered.">        for (int i = 0; i &lt; exponent; i++) {</span>
+<span class="fc" id="L66">            result *= base;</span>
+        }
+
+<span class="fc" id="L69">        return result;</span>
+    }
+
+    /**
+     * Calculates the factorial of a number.
+     * Factorial of n is n! = n * (n-1) * (n-2) * ... * 1
+     *
+     * @param n the number to calculate factorial for
+     * @return the factorial of n
+     */
+
+    private int calculateFactorial(int n) {
+<span class="fc bfc" id="L81" title="All 4 branches covered.">        if (n == 0 || n == 1) {</span>
+<span class="fc" id="L82">            return 1;</span>
+        }
+
+<span class="fc" id="L85">        int result = 1;</span>
+<span class="fc bfc" id="L86" title="All 2 branches covered.">        for (int i = 2; i &lt;= n; i++) {</span>
+<span class="fc" id="L87">            result *= i;</span>
+        }
+
+<span class="fc" id="L90">        return result;</span>
+    }
+
+    /**
+     * Checks if the current value has a specific characteristic.
+     * 'A' checks if the number is an Armstrong number.
+     * 'P' checks if the number is a Perfect number.
+     *
+     * @param value the characteristic to check ('A' for Armstrong, 'P' for Perfect)
+     * @return true if the number has the characteristic, false otherwise
+     * @throws NotSupportedOperationException if value is not 'A' or 'P'
+     * @throws NumberNotInAreaException if currentValue is less than 1
+     */
+
+    public Boolean hasCharacteristic(char value) {
+<span class="fc" id="L105">        int number = getCurrentValue().intValue();</span>
+
+<span class="fc bfc" id="L107" title="All 2 branches covered.">        if (number &lt; 1) {</span>
+<span class="fc" id="L108">            throw new NumberNotInAreaException(&quot;Number must be greater than or equal to 1&quot;);</span>
+        }
+
+<span class="fc bfc" id="L111" title="All 2 branches covered.">        if (value == 'A') {</span>
+<span class="fc" id="L112">            return isArmstrongNumber(number);</span>
+<span class="fc bfc" id="L113" title="All 2 branches covered.">        } else if (value == 'P') {</span>
+<span class="fc" id="L114">            return isPerfectNumber(number);</span>
+        } else {
+<span class="fc" id="L116">            throw new NotSupportedOperationException(&quot;Characteristic '&quot; + value + &quot;' is not supported&quot;);</span>
+        }
+    }
+
+    /**
+     * Checks if a number is an Armstrong number.
+     * An Armstrong number is a number that is equal to the sum of its digits
+     * each raised to the power of the number of digits.
+     * Example: 153 = 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153
+     *
+     * @param number the number to check
+     * @return true if the number is an Armstrong number, false otherwise
+     */
+
+    private boolean isArmstrongNumber(int number) {
+<span class="fc" id="L131">        int originalNumber = number;</span>
+<span class="fc" id="L132">        int numberOfDigits = String.valueOf(number).length();</span>
+<span class="fc" id="L133">        int sum = 0;</span>
+
+<span class="fc bfc" id="L135" title="All 2 branches covered.">        while (number &gt; 0) {</span>
+<span class="fc" id="L136">            int digit = number % 10;</span>
+<span class="fc" id="L137">            sum += (int) calculatePower(digit, numberOfDigits);</span>
+<span class="fc" id="L138">            number /= 10;</span>
+<span class="fc" id="L139">        }</span>
+
+<span class="fc bfc" id="L141" title="All 2 branches covered.">        return sum == originalNumber;</span>
+    }
+
+    /**
+     * Checks if a number is a Perfect number.
+     * A perfect number is a positive integer that is equal to the sum of its
+     * positive divisors, excluding the number itself.
+     * Example: 6 = 1 + 2 + 3, 28 = 1 + 2 + 4 + 7 + 14
+     *
+     * @param number the number to check
+     * @return true if the number is a Perfect number, false otherwise
+     */
+
+    private boolean isPerfectNumber(int number) {
+<span class="fc" id="L155">        int sum = 0;</span>
+
+        // Find all divisors (excluding the number itself)
+<span class="fc bfc" id="L158" title="All 2 branches covered.">        for (int i = 1; i &lt;= number / 2; i++) {</span>
+<span class="fc bfc" id="L159" title="All 2 branches covered.">            if (number % i == 0) {</span>
+<span class="fc" id="L160">                sum += i;</span>
+            }
+        }
+
+<span class="fc bfc" id="L164" title="All 2 branches covered.">        return sum == number;</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>

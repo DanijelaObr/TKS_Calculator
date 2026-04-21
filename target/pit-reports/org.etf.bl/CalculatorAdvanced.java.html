@@ -1,0 +1,2992 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <link rel="stylesheet" type="text/css" href="../style.css">
+</head>
+<body>
+
+
+<h1>CalculatorAdvanced.java</h1>
+
+<table class="src">
+
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_1'/>
+1
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_1'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>package org.etf.bl;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_2'/>
+2
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_2'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_3'/>
+3
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_3'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>/**</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_4'/>
+4
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_4'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> * An advanced calculator class that extends basic Calculator functionality.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_5'/>
+5
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_5'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> * Provides additional operations including power, factorial, and number characteristics.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_6'/>
+6
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_6'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> *</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_7'/>
+7
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_7'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> * @author Danijela Obradovic</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_8'/>
+8
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_8'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> * @version 1.0</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_9'/>
+9
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_9'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_10'/>
+10
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_10'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_11'/>
+11
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_11'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>public class CalculatorAdvanced extends Calculator {</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_12'/>
+12
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_12'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_13'/>
+13
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_13'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    /**</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_14'/>
+14
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_14'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Constructs a new CalculatorAdvanced with initial value of 0.0.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_15'/>
+15
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_15'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_16'/>
+16
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_16'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_17'/>
+17
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_17'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    public CalculatorAdvanced() {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_18'/>
+18
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_18'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        super();</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_19'/>
+19
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_19'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_20'/>
+20
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_20'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_21'/>
+21
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_21'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    /**</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_22'/>
+22
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_22'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Performs advanced calculations based on the given action.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_23'/>
+23
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_23'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * For digit actions (0-9): calculates currentValue raised to the power of action.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_24'/>
+24
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_24'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * For &#39;!&#39; action: calculates factorial of the integer part of currentValue.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_25'/>
+25
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_25'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     *</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_26'/>
+26
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_26'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @param action the action to perform (0-9 for power and ! for factorial)</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_27'/>
+27
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_27'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @throws NotSupportedOperationException if action is not supported</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_28'/>
+28
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_28'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @throws NumberNotInAreaException if currentValue is not in valid range for factorial</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_29'/>
+29
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_29'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_30'/>
+30
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_30'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_31'/>
+31
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_31'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    public void calculateAdvanced(char action) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_32'/>
+32
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_32'>4</a>
+<span>
+
+1. calculateAdvanced : changed conditional boundary &rarr; KILLED<br/>
+
+2. calculateAdvanced : negated conditional &rarr; KILLED<br/>
+
+3. calculateAdvanced : negated conditional &rarr; KILLED<br/>
+
+4. calculateAdvanced : changed conditional boundary &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        if (action &#62;= &#39;0&#39; &#38;&#38; action &#60;= &#39;9&#39;) {</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_33'/>
+33
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_33'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>            // Power operation</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_34'/>
+34
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_34'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>            int power = Character.getNumericValue(action);</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_35'/>
+35
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_35'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>            int base = getCurrentValue().intValue();</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_36'/>
+36
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_36'>1</a>
+<span>
+
+1. calculateAdvanced : removed call to org/etf/bl/CalculatorAdvanced::setCurrentValue &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            setCurrentValue(calculatePower(base, power));</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_37'/>
+37
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_37'>1</a>
+<span>
+
+1. calculateAdvanced : negated conditional &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        } else if (action == &#39;!&#39;) {</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_38'/>
+38
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_38'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>            // Factorial operation</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_39'/>
+39
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_39'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>            int number = getCurrentValue().intValue();</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_40'/>
+40
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_40'>4</a>
+<span>
+
+1. calculateAdvanced : negated conditional &rarr; KILLED<br/>
+
+2. calculateAdvanced : changed conditional boundary &rarr; KILLED<br/>
+
+3. calculateAdvanced : changed conditional boundary &rarr; KILLED<br/>
+
+4. calculateAdvanced : negated conditional &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            if (number &#60; 0 || number &#62; 10) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_41'/>
+41
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_41'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>                throw new NumberNotInAreaException(&#34;Factorial is only supported for numbers in range [0, 10]&#34;);</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_42'/>
+42
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_42'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>            }</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_43'/>
+43
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_43'>1</a>
+<span>
+
+1. calculateAdvanced : removed call to org/etf/bl/CalculatorAdvanced::setCurrentValue &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            setCurrentValue((double) calculateFactorial(number));</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_44'/>
+44
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_44'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        } else {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_45'/>
+45
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_45'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>            throw new NotSupportedOperationException(&#34;Action &#39;&#34; + action + &#34;&#39; is not supported&#34;);</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_46'/>
+46
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_46'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        }</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_47'/>
+47
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_47'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_48'/>
+48
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_48'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_49'/>
+49
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_49'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    /**</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_50'/>
+50
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_50'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Calculates the power of a number (base^exponent).</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_51'/>
+51
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_51'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Implementation without using Math.pow().</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_52'/>
+52
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_52'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     *</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_53'/>
+53
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_53'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @param base the base number</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_54'/>
+54
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_54'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @param exponent the exponent</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_55'/>
+55
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_55'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @return the result of base raised to exponent</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_56'/>
+56
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_56'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_57'/>
+57
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_57'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_58'/>
+58
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_58'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    private double calculatePower(int base, int exponent) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_59'/>
+59
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_59'>1</a>
+<span>
+
+1. calculatePower : negated conditional &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        if (exponent == 0) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_60'/>
+60
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_60'>1</a>
+<span>
+
+1. calculatePower : replaced double return with 0.0d for org/etf/bl/CalculatorAdvanced::calculatePower &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            return 1.0;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_61'/>
+61
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_61'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_62'/>
+62
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_62'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_63'/>
+63
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_63'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        double result = 1.0;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_64'/>
+64
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_64'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_65'/>
+65
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_65'>2</a>
+<span>
+
+1. calculatePower : negated conditional &rarr; KILLED<br/>
+
+2. calculatePower : changed conditional boundary &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        for (int i = 0; i &#60; exponent; i++) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_66'/>
+66
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_66'>1</a>
+<span>
+
+1. calculatePower : Replaced double multiplication with division &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            result *= base;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_67'/>
+67
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_67'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_68'/>
+68
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_68'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_69'/>
+69
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_69'>1</a>
+<span>
+
+1. calculatePower : replaced double return with 0.0d for org/etf/bl/CalculatorAdvanced::calculatePower &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        return result;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_70'/>
+70
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_70'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_71'/>
+71
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_71'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_72'/>
+72
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_72'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    /**</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_73'/>
+73
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_73'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Calculates the factorial of a number.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_74'/>
+74
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_74'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Factorial of n is n! = n * (n-1) * (n-2) * ... * 1</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_75'/>
+75
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_75'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     *</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_76'/>
+76
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_76'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @param n the number to calculate factorial for</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_77'/>
+77
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_77'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @return the factorial of n</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_78'/>
+78
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_78'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_79'/>
+79
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_79'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_80'/>
+80
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_80'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    private int calculateFactorial(int n) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_81'/>
+81
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_81'>2</a>
+<span>
+
+1. calculateFactorial : negated conditional &rarr; KILLED<br/>
+
+2. calculateFactorial : negated conditional &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        if (n == 0 || n == 1) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_82'/>
+82
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_82'>1</a>
+<span>
+
+1. calculateFactorial : replaced int return with 0 for org/etf/bl/CalculatorAdvanced::calculateFactorial &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            return 1;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_83'/>
+83
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_83'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_84'/>
+84
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_84'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_85'/>
+85
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_85'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        int result = 1;</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_86'/>
+86
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_86'>2</a>
+<span>
+
+1. calculateFactorial : negated conditional &rarr; KILLED<br/>
+
+2. calculateFactorial : changed conditional boundary &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        for (int i = 2; i &#60;= n; i++) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_87'/>
+87
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_87'>1</a>
+<span>
+
+1. calculateFactorial : Replaced integer multiplication with division &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            result *= i;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_88'/>
+88
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_88'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_89'/>
+89
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_89'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_90'/>
+90
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_90'>1</a>
+<span>
+
+1. calculateFactorial : replaced int return with 0 for org/etf/bl/CalculatorAdvanced::calculateFactorial &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        return result;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_91'/>
+91
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_91'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_92'/>
+92
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_92'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_93'/>
+93
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_93'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    /**</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_94'/>
+94
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_94'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Checks if the current value has a specific characteristic.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_95'/>
+95
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_95'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * &#39;A&#39; checks if the number is an Armstrong number.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_96'/>
+96
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_96'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * &#39;P&#39; checks if the number is a Perfect number.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_97'/>
+97
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_97'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     *</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_98'/>
+98
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_98'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @param value the characteristic to check (&#39;A&#39; for Armstrong, &#39;P&#39; for Perfect)</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_99'/>
+99
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_99'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @return true if the number has the characteristic, false otherwise</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_100'/>
+100
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_100'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @throws NotSupportedOperationException if value is not &#39;A&#39; or &#39;P&#39;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_101'/>
+101
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_101'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @throws NumberNotInAreaException if currentValue is less than 1</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_102'/>
+102
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_102'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_103'/>
+103
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_103'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_104'/>
+104
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_104'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    public Boolean hasCharacteristic(char value) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_105'/>
+105
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_105'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        int number = getCurrentValue().intValue();</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_106'/>
+106
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_106'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_107'/>
+107
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_107'>2</a>
+<span>
+
+1. hasCharacteristic : negated conditional &rarr; KILLED<br/>
+
+2. hasCharacteristic : changed conditional boundary &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        if (number &#60; 1) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_108'/>
+108
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_108'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>            throw new NumberNotInAreaException(&#34;Number must be greater than or equal to 1&#34;);</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_109'/>
+109
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_109'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_110'/>
+110
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_110'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_111'/>
+111
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_111'>1</a>
+<span>
+
+1. hasCharacteristic : negated conditional &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        if (value == &#39;A&#39;) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_112'/>
+112
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_112'>2</a>
+<span>
+
+1. hasCharacteristic : replaced Boolean return with False for org/etf/bl/CalculatorAdvanced::hasCharacteristic &rarr; KILLED<br/>
+
+2. hasCharacteristic : replaced Boolean return with True for org/etf/bl/CalculatorAdvanced::hasCharacteristic &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            return isArmstrongNumber(number);</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_113'/>
+113
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_113'>1</a>
+<span>
+
+1. hasCharacteristic : negated conditional &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        } else if (value == &#39;P&#39;) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_114'/>
+114
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_114'>2</a>
+<span>
+
+1. hasCharacteristic : replaced Boolean return with False for org/etf/bl/CalculatorAdvanced::hasCharacteristic &rarr; KILLED<br/>
+
+2. hasCharacteristic : replaced Boolean return with True for org/etf/bl/CalculatorAdvanced::hasCharacteristic &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            return isPerfectNumber(number);</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_115'/>
+115
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_115'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        } else {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_116'/>
+116
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_116'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>            throw new NotSupportedOperationException(&#34;Characteristic &#39;&#34; + value + &#34;&#39; is not supported&#34;);</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_117'/>
+117
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_117'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_118'/>
+118
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_118'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_119'/>
+119
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_119'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_120'/>
+120
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_120'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    /**</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_121'/>
+121
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_121'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Checks if a number is an Armstrong number.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_122'/>
+122
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_122'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * An Armstrong number is a number that is equal to the sum of its digits</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_123'/>
+123
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_123'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * each raised to the power of the number of digits.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_124'/>
+124
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_124'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Example: 153 = 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_125'/>
+125
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_125'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     *</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_126'/>
+126
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_126'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @param number the number to check</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_127'/>
+127
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_127'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @return true if the number is an Armstrong number, false otherwise</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_128'/>
+128
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_128'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_129'/>
+129
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_129'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_130'/>
+130
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_130'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    private boolean isArmstrongNumber(int number) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_131'/>
+131
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_131'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        int originalNumber = number;</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_132'/>
+132
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_132'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        int numberOfDigits = String.valueOf(number).length();</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_133'/>
+133
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_133'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        int sum = 0;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_134'/>
+134
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_134'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_135'/>
+135
+</td>
+<td class='uncertain'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_135'>2</a>
+<span>
+
+1. isArmstrongNumber : changed conditional boundary &rarr; TIMED_OUT<br/>
+
+2. isArmstrongNumber : negated conditional &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='uncertain'>        while (number &#62; 0) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_136'/>
+136
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_136'>1</a>
+<span>
+
+1. isArmstrongNumber : Replaced integer modulus with multiplication &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            int digit = number % 10;</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_137'/>
+137
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_137'>1</a>
+<span>
+
+1. isArmstrongNumber : Replaced integer addition with subtraction &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            sum += (int) calculatePower(digit, numberOfDigits);</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_138'/>
+138
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_138'>1</a>
+<span>
+
+1. isArmstrongNumber : Replaced integer division with multiplication &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            number /= 10;</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_139'/>
+139
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_139'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_140'/>
+140
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_140'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_141'/>
+141
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_141'>2</a>
+<span>
+
+1. isArmstrongNumber : negated conditional &rarr; KILLED<br/>
+
+2. isArmstrongNumber : replaced boolean return with true for org/etf/bl/CalculatorAdvanced::isArmstrongNumber &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        return sum == originalNumber;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_142'/>
+142
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_142'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_143'/>
+143
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_143'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_144'/>
+144
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_144'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    /**</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_145'/>
+145
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_145'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Checks if a number is a Perfect number.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_146'/>
+146
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_146'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * A perfect number is a positive integer that is equal to the sum of its</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_147'/>
+147
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_147'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * positive divisors, excluding the number itself.</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_148'/>
+148
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_148'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * Example: 6 = 1 + 2 + 3, 28 = 1 + 2 + 4 + 7 + 14</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_149'/>
+149
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_149'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     *</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_150'/>
+150
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_150'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @param number the number to check</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_151'/>
+151
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_151'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     * @return true if the number is a Perfect number, false otherwise</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_152'/>
+152
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_152'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>     */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_153'/>
+153
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_153'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_154'/>
+154
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_154'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    private boolean isPerfectNumber(int number) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_155'/>
+155
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_155'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        int sum = 0;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_156'/>
+156
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_156'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_157'/>
+157
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_157'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        // Find all divisors (excluding the number itself)</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_158'/>
+158
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_158'>3</a>
+<span>
+
+1. isPerfectNumber : negated conditional &rarr; KILLED<br/>
+
+2. isPerfectNumber : changed conditional boundary &rarr; KILLED<br/>
+
+3. isPerfectNumber : Replaced integer division with multiplication &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        for (int i = 1; i &#60;= number / 2; i++) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_159'/>
+159
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_159'>2</a>
+<span>
+
+1. isPerfectNumber : negated conditional &rarr; KILLED<br/>
+
+2. isPerfectNumber : Replaced integer modulus with multiplication &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>            if (number % i == 0) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_160'/>
+160
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_160'>1</a>
+<span>
+
+1. isPerfectNumber : Replaced integer addition with subtraction &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>                sum += i;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_161'/>
+161
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_161'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>            }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_162'/>
+162
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_162'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>        }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_163'/>
+163
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_163'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_164'/>
+164
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_164'>2</a>
+<span>
+
+1. isPerfectNumber : negated conditional &rarr; KILLED<br/>
+
+2. isPerfectNumber : replaced boolean return with true for org/etf/bl/CalculatorAdvanced::isPerfectNumber &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        return sum == number;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_165'/>
+165
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_165'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@589fb74d_166'/>
+166
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_166'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>}</span></pre></td></tr>
+
+
+
+<tr><td></td><td></td><td><h2>Mutations</h2></td></tr>
+
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_32'>32</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_32'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#9]</span></span> changed conditional boundary &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedActionThrowsException(char)]/[test-template-invocation:#8]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>3.<span><b>3</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testFactorialWithNumberGreaterThan10ThrowsException()]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>4.<span><b>4</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#1]</span></span> changed conditional boundary &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_36'>36</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_36'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPowerWithNegativeBase()]</span></span> removed call to org/etf/bl/CalculatorAdvanced::setCurrentValue &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_37'>37</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_37'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testFactorialWithNumberGreaterThan10ThrowsException()]</span></span> negated conditional &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_40'>40</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_40'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testFactorialWithNumberGreaterThan10ThrowsException()]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#11]</span></span> changed conditional boundary &rarr; KILLED</p> <p class='KILLED'><span class='pop'>3.<span><b>3</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#1]</span></span> changed conditional boundary &rarr; KILLED</p> <p class='KILLED'><span class='pop'>4.<span><b>4</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#1]</span></span> negated conditional &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_43'>43</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_43'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculateAdvanced<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#1]</span></span> removed call to org/etf/bl/CalculatorAdvanced::setCurrentValue &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_59'>59</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_59'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculatePower<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPowerWithNegativeBase()]</span></span> negated conditional &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_60'>60</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_60'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculatePower<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#1]</span></span> replaced double return with 0.0d for org/etf/bl/CalculatorAdvanced::calculatePower &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_65'>65</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_65'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculatePower<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPowerWithNegativeBase()]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>calculatePower<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPowerWithNegativeBase()]</span></span> changed conditional boundary &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_66'>66</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_66'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculatePower<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPowerWithNegativeBase()]</span></span> Replaced double multiplication with division &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_69'>69</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_69'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculatePower<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPowerWithNegativeBase()]</span></span> replaced double return with 0.0d for org/etf/bl/CalculatorAdvanced::calculatePower &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_81'>81</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_81'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculateFactorial<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#10]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>calculateFactorial<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#10]</span></span> negated conditional &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_82'>82</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_82'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculateFactorial<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#1]</span></span> replaced int return with 0 for org/etf/bl/CalculatorAdvanced::calculateFactorial &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_86'>86</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_86'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculateFactorial<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#10]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>calculateFactorial<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#10]</span></span> changed conditional boundary &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_87'>87</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_87'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculateFactorial<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#10]</span></span> Replaced integer multiplication with division &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_90'>90</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_90'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>calculateFactorial<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#10]</span></span> replaced int return with 0 for org/etf/bl/CalculatorAdvanced::calculateFactorial &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_107'>107</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_107'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>hasCharacteristic<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedCharacteristicThrowsException(char)]/[test-template-invocation:#6]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>hasCharacteristic<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1]</span></span> changed conditional boundary &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_111'>111</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_111'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>hasCharacteristic<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedCharacteristicThrowsException(char)]/[test-template-invocation:#6]</span></span> negated conditional &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_112'>112</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_112'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>hasCharacteristic<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#14]</span></span> replaced Boolean return with False for org/etf/bl/CalculatorAdvanced::hasCharacteristic &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>hasCharacteristic<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#2]</span></span> replaced Boolean return with True for org/etf/bl/CalculatorAdvanced::hasCharacteristic &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_113'>113</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_113'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>hasCharacteristic<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedCharacteristicThrowsException(char)]/[test-template-invocation:#6]</span></span> negated conditional &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_114'>114</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_114'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>hasCharacteristic<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1]</span></span> replaced Boolean return with False for org/etf/bl/CalculatorAdvanced::hasCharacteristic &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>hasCharacteristic<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPerfectNumberWithOne()]</span></span> replaced Boolean return with True for org/etf/bl/CalculatorAdvanced::hasCharacteristic &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_135'>135</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_135'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>isArmstrongNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#14]</span></span> negated conditional &rarr; KILLED</p> <p class='TIMED_OUT'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>isArmstrongNumber<br/><b>Killed by : </b>none</span></span> changed conditional boundary &rarr; TIMED_OUT</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_136'>136</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_136'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>isArmstrongNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#14]</span></span> Replaced integer modulus with multiplication &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_137'>137</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_137'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>isArmstrongNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#14]</span></span> Replaced integer addition with subtraction &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_138'>138</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_138'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>isArmstrongNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#14]</span></span> Replaced integer division with multiplication &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_141'>141</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_141'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>isArmstrongNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#14]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>isArmstrongNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#2]</span></span> replaced boolean return with true for org/etf/bl/CalculatorAdvanced::isArmstrongNumber &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_158'>158</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_158'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>isPerfectNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>isPerfectNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1]</span></span> changed conditional boundary &rarr; KILLED</p> <p class='KILLED'><span class='pop'>3.<span><b>3</b><br/><b>Location : </b>isPerfectNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1]</span></span> Replaced integer division with multiplication &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_159'>159</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_159'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>isPerfectNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>isPerfectNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1]</span></span> Replaced integer modulus with multiplication &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_160'>160</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_160'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>isPerfectNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1]</span></span> Replaced integer addition with subtraction &rarr; KILLED</p> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@589fb74d_164'>164</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@589fb74d_164'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>isPerfectNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1]</span></span> negated conditional &rarr; KILLED</p> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>isPerfectNumber<br/><b>Killed by : </b>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPerfectNumberWithOne()]</span></span> replaced boolean return with true for org/etf/bl/CalculatorAdvanced::isPerfectNumber &rarr; KILLED</p> 
+</td>
+</tr>
+
+</table>
+
+
+<h2>Active mutators</h2>
+<ul>
+
+<li class='mutator'>CONDITIONALS_BOUNDARY</li>
+
+<li class='mutator'>EMPTY_RETURNS</li>
+
+<li class='mutator'>FALSE_RETURNS</li>
+
+<li class='mutator'>INCREMENTS</li>
+
+<li class='mutator'>INVERT_NEGS</li>
+
+<li class='mutator'>MATH</li>
+
+<li class='mutator'>NEGATE_CONDITIONALS</li>
+
+<li class='mutator'>NULL_RETURNS</li>
+
+<li class='mutator'>PRIMITIVE_RETURNS</li>
+
+<li class='mutator'>TRUE_RETURNS</li>
+
+<li class='mutator'>VOID_METHOD_CALLS</li>
+
+</ul>
+
+<h2>Tests examined</h2>
+<ul>
+<li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testFactorialWithNumberGreaterThan10ThrowsException()] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#1] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#10] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#5] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#4] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#3] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#2] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#9] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#8] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#7] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#11] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testFactorialOperation(java.lang.Double, java.lang.Double)]/[test-template-invocation:#6] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedCharacteristicThrowsException(char)]/[test-template-invocation:#6] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedCharacteristicThrowsException(char)]/[test-template-invocation:#7] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedCharacteristicThrowsException(char)]/[test-template-invocation:#4] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedCharacteristicThrowsException(char)]/[test-template-invocation:#5] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedCharacteristicThrowsException(char)]/[test-template-invocation:#2] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedCharacteristicThrowsException(char)]/[test-template-invocation:#3] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testHasCharacteristicWithNumberLessThan1ThrowsException()] (1 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#14] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#2] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#13] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonPerfectNumbers(java.lang.Double)]/[test-template-invocation:#3] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#3] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonPerfectNumbers(java.lang.Double)]/[test-template-invocation:#4] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#2] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonPerfectNumbers(java.lang.Double)]/[test-template-invocation:#1] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonPerfectNumbers(java.lang.Double)]/[test-template-invocation:#2] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPerfectNumbers(java.lang.Double)]/[test-template-invocation:#4] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonPerfectNumbers(java.lang.Double)]/[test-template-invocation:#8] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonPerfectNumbers(java.lang.Double)]/[test-template-invocation:#5] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonPerfectNumbers(java.lang.Double)]/[test-template-invocation:#6] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#1] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#3] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#2] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#5] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#4] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#7] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#6] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#9] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#8] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#7] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#4] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#3] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#6] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#5] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPerfectNumberWithOne()] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#12] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#11] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#10] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonPerfectNumbers(java.lang.Double)]/[test-template-invocation:#7] (1 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedCharacteristicThrowsException(char)]/[test-template-invocation:#1] (6 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testNonArmstrongNumbers(java.lang.Double)]/[test-template-invocation:#1] (37 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedActionThrowsException(char)]/[test-template-invocation:#8] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedActionThrowsException(char)]/[test-template-invocation:#2] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPowerWithNegativeBase()] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#10] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#9] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#8] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#7] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#6] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#4] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#5] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#2] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#3] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedActionThrowsException(char)]/[test-template-invocation:#1] (1 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testPowerWithZeroBase()] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testPowerOperation(java.lang.Double, char, java.lang.Double)]/[test-template-invocation:#1] (1 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testCombinedOperations()] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedActionThrowsException(char)]/[test-template-invocation:#5] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedActionThrowsException(char)]/[test-template-invocation:#7] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedActionThrowsException(char)]/[test-template-invocation:#9] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedActionThrowsException(char)]/[test-template-invocation:#4] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedActionThrowsException(char)]/[test-template-invocation:#3] (0 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[test-template:testUnsupportedActionThrowsException(char)]/[test-template-invocation:#6] (1 ms)</li><li>org.etf.bl.CalculatorAdvancedTest.[engine:junit-jupiter]/[class:org.etf.bl.CalculatorAdvancedTest]/[method:testFactorialWithNegativeNumberThrowsException()] (33 ms)</li>
+</ul>
+
+<br/>
+
+Report generated by <a href='https://pitest.org'>PIT</a> 1.15.3
+
+</body>
+</html>

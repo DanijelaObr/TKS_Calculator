@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"org.etf.bl","l":"Calculator"},{"p":"org.etf.bl","l":"CalculatorAdvanced"},{"p":"org.etf.bl","l":"DivisionByZeroException"},{"p":"org.etf.bl","l":"Main"},{"p":"org.etf.bl","l":"NotSupportedOperationException"},{"p":"org.etf.bl","l":"NumberNotInAreaException"}];updateSearchResults();
